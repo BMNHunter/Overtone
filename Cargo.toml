@@ -3,6 +3,7 @@ name = "overtone"
 version = "0.1.0"
 edition = "2024"
 description = "A click-through music bar for Windows: Spotify track, synced lyrics and a live waveform."
+license = "MIT"
 
 [dependencies]
 # Already part of `windows`; its macros and maths types need them by name.

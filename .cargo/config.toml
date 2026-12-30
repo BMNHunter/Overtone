@@ -1,0 +1,4 @@
+# Link with the linker and libraries that ship with Rust, so no Visual Studio or MinGW is needed.
+[target.x86_64-pc-windows-gnullvm]
+linker = "rust-lld"
+rustflags = ["-Clink-self-contained=yes"]
